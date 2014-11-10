@@ -2,9 +2,11 @@
 
 ### Membres
 
-* "Quentin Jeanmono":mailto:quentin.jeanmono@he-arc.ch
-* "Karim Luy":mailto:karim.luy@he-arc.ch
-* "Thomas Roulin":mailto:thomas.roulin@he-arc.ch
+* Quentin Jeanmonod 
+***
+quentin.jeanmono@he-arc.ch
+* Karim Luy karim.luy@he-arc.ch
+* Thomas Roulin thomas.roulin@he-arc.ch
 
 ### Descriptif
 
