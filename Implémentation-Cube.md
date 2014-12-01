@@ -2,8 +2,8 @@
 Pour ce travail nous utiliserons un Rubik’s Cube classique, c’est-à-dire un 3x3x3. Il contiendrait donc 27 pièces qui sont en fait réparties comme suit :
 *	1 axe central
 *	6 centres connectés à l’axe central, ils ne bougent donc jamais réellement
-*	8 arrêtes
-*	12 coins
+*	12 arrêtes
+*	8 coins
 
 Cela pour expliquer que seules 20 (12+8) pièces du cube sont importantes, celles qui peuvent donc bouger.
 ## Classe Cube
