@@ -1,9 +1,9 @@
 # Implémentation du cube
 Pour ce travail nous utiliserons un Rubik’s Cube classique, c’est-à-dire un 3x3x3. Il contiendrait donc 27 pièces qui sont en fait réparties comme suit :
-•	1 axe central
-•	6 centres connectés à l’axe central, ils ne bougent donc jamais réellement
-•	8 arrêtes
-•	12 coins
+*	1 axe central
+*	6 centres connectés à l’axe central, ils ne bougent donc jamais réellement
+*	8 arrêtes
+*	12 coins
 Cela pour expliquer que seules pièces du cube sont importantes, qui peuvent donc bouger.
 ## Classe Cube
 Voici deux différentes manières que nous avons imaginées afin de représenter le Cube. Certes les méthodes sont proches, mais c’est dans la réflexion que cela sera différent.
