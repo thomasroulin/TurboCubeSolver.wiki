@@ -1,4 +1,4 @@
-![Banner](https://raw.githubusercontent.com/thomasroulin/TurboCubeSolver/master/Pictures/banner_003.png)
+![Banner](https://raw.githubusercontent.com/thomasroulin/TurboCubeSolver/master/Pictures/LoadScreen_0.png)
 
 ### Membres
 
