@@ -5,7 +5,7 @@ Pour ce travail nous utiliserons un Rubik’s Cube classique, c’est-à-dire un
 *	8 arrêtes
 *	12 coins
 
-Cela pour expliquer que seules pièces du cube sont importantes, qui peuvent donc bouger.
+Cela pour expliquer que seules 20 pièces du cube sont importantes, celles qui peuvent donc bouger.
 ## Classe Cube
 Voici deux différentes manières que nous avons imaginées afin de représenter le Cube. Certes les méthodes sont proches, mais c’est dans la réflexion que cela sera différent.
 Nous avons écarté l’implémentation par côté, c’est-à-dire 6 matrices 3x3 car on y trouverait une redondance des Cubies.
