@@ -16,6 +16,6 @@ Une matrice 3x3x3, contenant aussi les pièces « inutiles ».
 Le Cubie est le nom donné à chaque pièces du Rubik’s Cube. La classe Cubie sera le parent des classes CornerCubie et EdgeCubie.
 Chaque Cubie est unique, seule son orientation et sa position peut être modifiée, la Cubie connaît sa propre orientation.
 ### CornerCubie
-Cette pièce est faite de 3 couleurs, elle permet donc 3 positions différentes.
+Cette pièce est faite de 3 couleurs, elle permet donc 3 orientions différentes.
 ### EdgeCubie
-Cette pièce est faite de 2 couleurs et permet alors 2 positions.
+Cette pièce est faite de 2 couleurs et permet alors 2 orientations.
