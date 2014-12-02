@@ -2,22 +2,14 @@
 Considering the program has to take an unresolved cube and outputs the solution, we have decided to divide the graphical aspect into two different sections: input and output. The input mechanism is used so that the user can input each color individually on the cube's surface, whereas the output will show each move using arrows and then execute the move to prepare the cube for the next move.
 
 ## Input
+A Rubik's Cube consists of, in fact, 26 smaller 'cubies' as oposed to 54 colored stickers; this means            that when a move is executed, there are 8 cubies that rotate around the central cubie. As illustrated in the image below.
 
-<table style="width:100%">
-  <tr>
-    <td>
-         A Rubik's Cube consists of, in fact, 26 smaller 'cubies' as oposed to 54 colored stickers; this means            that when a move is executed, there are 8 cubies that rotate around the central cubie. As illustrated in the image on the right.
+As shown below, the yellow, red, and blue axes (each colored by the central cubie of that face) do not move, only the up “U” face has turned counterclockwise “U'”. Subsequently, the orange and two yellow stickers on the blue, frontal face “F” in the first image end up in the same order on the red, right face “R”.
 
-   </td>
-    <td rowspan = "2">
-         ![Rubik's Move](https://github.com/thomasroulin/TurboCubeSolver/blob/master/Pictures/Rubik'sMove.png "Rubik's cube movement")
-    </td>
-  </tr>
-  <tr>
-    <td>
-       As shown, the yellow, red, and blue axes (each colored by the central cubie of that face) do not move, only the up “U” face has turned counterclockwise “U'”. Subsequently, the orange and two yellow stickers on the blue, frontal face “F” in the first image end up in the same order on the red, right face “R”.
-    </td>
-  </tr>
+<p align="center">
+
+ <img src="https://github.com/thomasroulin/TurboCubeSolver/blob/master/Pictures/Rubik'sMove.png" alt="Rubik's move">
+</p>
 
 As shown, the yellow, red, and blue axes (each colored by the central cubie of that face) do not move, only the up “U” face has turned counterclockwise “U'”. Subsequently, the orange and two yellow stickers on the blue, frontal face “F” in the first image end up in the same order on the red, right face “R”.
 
