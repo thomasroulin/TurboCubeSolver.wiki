@@ -1,4 +1,4 @@
-# Fridrich's method a.k.a CFOP
+# Fridrich's method (CFOP)
 
 ## 1. Intro
 
@@ -42,3 +42,8 @@ This section explains the Fridrich algorithm, how it works, and how we will impl
 1.	Move the cubies to their correct location
 
 ![](https://raw.githubusercontent.com/thomasroulin/TurboCubeSolver/master/Pictures/Fridrich%20Resolution/PLL.png)
+
+# Bruteforce ! (Nice to have)
+The Algorithm – Intelligent BruteForce (Nice to have)
+
+According to recent research, a Rubik's Cube can be solved in 22 moves or less. Since a cube has 18 possible moves at any given time, that means that the total number of different possible states of a cube is aproximately 18^22 = 43,250,000,000,000,000,000. The logical approach would be to generate a recursive tree where each node would have 18 branches, the first layer is a solved cube, and there would be a maximum of 22 layer depths. The main issue with this technique is that working with that many leaves would require 18^22 x 20 objects to be placed in primary memory, and personal computers cannot hold that much information with current technology. Furthermore, this algorithm, considering each operation would take 1 second to be treated, would take 1,371,448,503,297 years to solve one cube. To solve the memory issue, a solution would be to work one branch at a time. As we do not know exactly how to reduce the amount of time required for this algorithm to work in a reasonable amount of time; we decided to leave this solution aside for now and if we have some time implement it for a 2x2x2 cube.
