@@ -2,7 +2,7 @@
 
 ### Présentation
 
-Date: 19 Janvier 2015
+Date: **19 Janvier 2015**
 
 ### Membres
 
