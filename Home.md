@@ -1,5 +1,9 @@
 ![Banner](https://raw.githubusercontent.com/thomasroulin/TurboCubeSolver/master/Pictures/LoadScreen_0.png)
 
+### Présentation
+
+Date: 19 Janvier 2015
+
 ### Membres
 
 >* Quentin Jeanmonod quentin.jeanmono@he-arc.ch
